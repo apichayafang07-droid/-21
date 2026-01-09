@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>พลเมืองดิจิทัลในศตวรรษที่ 21</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <nav>
+        <div class="logo">Digital Citizen 21</div>
+        <div class="nav-links">
+            <a href="#home">หน้าแรก</a>
+            <a href="#definition">ความหมาย</a>
+            <a href="#rights">สิทธิและหน้าที่</a>
+            <a href="#safety">ความปลอดภัย</a>
+            <a href="#ethics">จริยธรรม</a>
+            <a href="#quiz">แบบทดสอบ</a>
+            <a href="#references">แหล่งอ้างอิง</a>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1 class="fade-in">พลเมืองดิจิทัล<br>ในศตวรรษที่ 21</h1>
+        <p class="subtitle fade-in">เตรียมพร้อมสู่โลกอนาคต ด้วยความเข้าใจ รับผิดชอบ และใช้เทคโนโลยีอย่างสร้างสรรค์</p>
+        <a href="#definition" class="btn fade-in">เริ่มต้นเรียนรู้</a>
+    </header>
+
+    <section id="definition">
+        <h2 class="section-title fade-in">ความหมายและบทบาท</h2>
+
+        <!-- Trigger Icon -->
+        <div class="definition-trigger fade-in" onclick="openDefinitionModal()">
+            <div class="trigger-icon">
+                <span class="material-icons">touch_app</span>
+            </div>
+            <h3>คลิกเพื่อดูรายละเอียด</h3>
+            <p>พลเมืองดิจิทัลคืออะไร?</p>
+            <div class="pulse-ring"></div>
+        </div>
+
+        <!-- Hidden Modal/Overlay -->
+        <div id="definition-modal" class="modal-overlay">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeDefinitionModal()">&times;</span>
+                <h2 style="color: var(--primary-color); margin-bottom: 2rem;">พลเมืองดิจิทัล (Digital Citizen)</h2>
+
+                <div class="modal-grid">
+                    <div class="modal-text">
+                        <p>
+                            <strong>พลเมืองดิจิทัล</strong> หมายถึง
+                            บุคคลที่มีความสามารถในการใช้เทคโนโลยีและสื่อดิจิทัลอย่างเข้าใจ มีวิจารณญาณ
+                            และมีความรับผิดชอบต่อตนเองและสังคมในโลกออนไลน์
+                        </p>
+                        <p>
+                            บทบาทสำคัญคือการเป็นผู้สร้างสรรค์และผู้เสพสื่อที่ดี
+                            ไม่เพียงแต่ใช้เทคโนโลยีเพื่อความสะดวกสบาย
+                            แต่ยังต้องคำนึงถึงผลกระทบที่จะเกิดขึ้นต่อผู้อื่น และช่วยกันสร้างสังคมออนไลน์ที่น่าอยู่
+                        </p>
+                        <p style="margin-top: 1rem;">
+                            <a href="https://www.okmd.or.th/okmd-kratooktomkit/4673/" target="_blank"
+                                class="read-more-link">
+                                <span class="material-icons"
+                                    style="font-size: 1.2rem; vertical-align: bottom;">link</span>
+                                อ่านเพิ่มเติมจาก OKMD
+                            </a>
+                        </p>
+                        <div class="infographic-container">
+                            <div class="info-header">คุณสมบัติพลเมืองดิจิทัล</div>
+                            <div class="interactive-info-grid">
+                                <div class="info-card">
+                                    <div class="info-icon"><span class="material-icons">memory</span></div>
+                                    <h4>เข้าใจเทคโนโลยี</h4>
+                                    <p>ใช้เครื่องมือและสื่อดิจิทัลเป็น<br>แก้ปัญหาทางเทคนิคเบื้องต้นได้</p>
+                                </div>
+                                <div class="info-card center-card">
+                                    <div class="info-icon"><span class="material-icons">psychology</span></div>
+                                    <h4>มีวิจารณญาณ</h4>
+                                    <p>คิดวิเคราะห์ แยกแยะข่าวสาร<br>รู้เท่าทันสื่อ ไม่หลงเชื่อข่าวปลอม</p>
+                                </div>
+                                <div class="info-card">
+                                    <div class="info-icon"><span class="material-icons">verified_user</span></div>
+                                    <h4>มีความรับผิดชอบ</h4>
+                                    <p>เคารพสิทธิผู้อื่นและกฎหมาย<br>สร้างร่องรอยดิจิทัลที่ดี</p>
+                                </div>
+                            </div>
+                            <div class="info-footer">"สังคมออนไลน์น่าอยู่ เริ่มต้นที่ตัวเรา"</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rights">
+        <h2 class="section-title fade-in">สิทธิ หน้าที่ และความรับผิดชอบ</h2>
+        <div class="interactive-rights-grid">
+            <!-- Item 1: Rights -->
+            <div class="right-trigger fade-in" onclick="openRightModal('modal-rights')">
+                <div class="right-icon-wrapper">
+                    <span class="material-icons">gavel</span>
+                </div>
+                <h3>สิทธิ</h3>
+                <p>Rights</p>
+            </div>
+
+            <!-- Item 2: Duties -->
+            <div class="right-trigger fade-in" onclick="openRightModal('modal-duties')">
+                <div class="right-icon-wrapper">
+                    <span class="material-icons">assignment_turned_in</span>
+                </div>
+                <h3>หน้าที่</h3>
+                <p>Duties</p>
+            </div>
+
+            <!-- Item 3: Responsibility -->
+            <div class="right-trigger fade-in" onclick="openRightModal('modal-resp')">
+                <div class="right-icon-wrapper">
+                    <span class="material-icons">favorite</span>
+                </div>
+                <h3>ความรับผิดชอบ</h3>
+                <p>Responsibility</p>
+            </div>
+        </div>
+
+        <!-- Modals -->
+        <!-- Rights Modal -->
+        <div id="modal-rights" class="rights-modal-overlay">
+            <div class="rights-modal-content">
+                <span class="close-rights-modal" onclick="closeRightModal('modal-rights')">&times;</span>
+                <div class="modal-header-icon"><span class="material-icons">gavel</span></div>
+                <h2>สิทธิ (Rights)</h2>
+                <p>
+                    สิทธิในการเข้าถึงข้อมูลข่าวสาร สิทธิในความเป็นส่วนตัว (Privacy)
+                    และสิทธิในการแสดงความคิดเห็นโดยไม่ละเมิดผู้อื่น
+                </p>
+                <a href="https://pdpa.pro/blogs/rights-of-data-subject-pdpa" target="_blank" class="modal-link-btn">
+                    อ่านเรื่องสิทธิ PDPA <span class="material-icons">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Duties Modal -->
+        <div id="modal-duties" class="rights-modal-overlay">
+            <div class="rights-modal-content">
+                <span class="close-rights-modal" onclick="closeRightModal('modal-duties')">&times;</span>
+                <div class="modal-header-icon"><span class="material-icons">assignment_turned_in</span></div>
+                <h2>หน้าที่ (Duties)</h2>
+                <p>
+                    ปฏิบัติตามกฎหมาย พรบ. คอมพิวเตอร์ ไม่เผยแพร่ข่าวปลอม (Fake News)
+                    และการเคารพกฎกติกาของแพลตฟอร์มต่างๆ
+                </p>
+                <a href="https://justicechannel.org/listen/cybercrime/fake-news" target="_blank" class="modal-link-btn">
+                    ข้อมูลเรื่อง Fake News <span class="material-icons">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Responsibility Modal -->
+        <div id="modal-resp" class="rights-modal-overlay">
+            <div class="rights-modal-content">
+                <span class="close-rights-modal" onclick="closeRightModal('modal-resp')">&times;</span>
+                <div class="modal-header-icon"><span class="material-icons">favorite</span></div>
+                <h2>ความรับผิดชอบ (Responsibility)</h2>
+                <p>
+                    รับผิดชอบต่อการกระทำของตนเองบนโลกออนไลน์ การไม่ Cyberbullying
+                    และการช่วยสอดส่องดูแลความปลอดภัยให้ชุมชน
+                </p>
+                <a href="https://www.unicef.org/thailand/th/stories/%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9A%E0%B8%B9%E0%B8%A5%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3"
+                    target="_blank" class="modal-link-btn">
+                    ยุติ Cyberbullying (Unicef) <span class="material-icons">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="safety">
+        <h2 class="section-title fade-in">ความปลอดภัยและการรู้เท่าทัน</h2>
+        <div class="content-grid" style="direction: rtl;"> <!-- Swap layout for visual interest -->
+            <div class="text-block fade-in" style="direction: ltr;">
+                <p>
+                    <strong>การรู้เท่าทันสื่อดิจิทัล (Digital Literacy)</strong> คือทักษะในการวิเคราะห์ ประเมิน
+                    และจัดการข้อมูลต่างๆ ที่ได้รับ เพื่อไม่ให้ตกเป็นเหยื่อของการหลอกลวงหรือข้อมูลบิดเบือน
+                    <!-- Trigger Icon -->
+                <div class="safety-trigger-container fade-in">
+                    <div class="safety-trigger" onclick="openSafetyModal()">
+                        <div class="safety-icon-wrapper">
+                            <span class="material-icons">security</span>
+                        </div>
+                        <h3>ความปลอดภัยและการรู้เท่าทัน</h3>
+                        <p>Digital Safety & Literacy</p>
+                        <div class="shield-pulse"></div>
+                    </div>
+                </div>
+
+                <!-- Hidden Modal -->
+                <div id="safety-modal" class="modal-overlay">
+                    <div class="modal-content safety-modal-content">
+                        <span class="close-modal" onclick="closeSafetyModal()">&times;</span>
+                        <div class="modal-header-safety">
+                            <span class="material-icons">verified_user</span>
+                            <h2>การรู้เท่าทันสื่อดิจิทัล (Digital Literacy)</h2>
+                        </div>
+
+                        <div class="modal-body-safety">
+                            <p class="literacy-def">
+                                คือทักษะในการวิเคราะห์ ประเมิน และจัดการข้อมูลต่างๆ ที่ได้รับ
+                                เพื่อไม่ให้ตกเป็นเหยื่อของการหลอกลวงหรือข้อมูลบิดเบือน
+                            </p>
+
+                            <a href="https://www.commonsense.org/education/digital-citizenship/information-literacy"
+                                target="_blank" class="safety-link">
+                                What is Digital Literacy? <span class="material-icons">open_in_new</span>
+                            </a>
+
+                            <a href="https://knowledgeportal.okmd.or.th/knowledge/688141fd88c1d" target="_blank"
+                                class="safety-link" style="margin-left: 1rem;">
+                                OKMD Knowledge Portal <span class="material-icons">link</span>
+                            </a>
+
+                            <div class="safety-checklist">
+                                <div class="checklist-item">
+                                    <span class="material-icons check-icon">check_circle</span>
+                                    <span>ตรวจสอบแหล่งที่มาของข้อมูล</span>
+                                </div>
+                                <div class="checklist-item">
+                                    <span class="material-icons check-icon">check_circle</span>
+                                    <span>ตั้งรหัสผ่านที่รัดกุม (Strong Password)</span>
+                                </div>
+                                <div class="checklist-item">
+                                    <span class="material-icons check-icon">check_circle</span>
+                                    <span>ไม่เปิดเผยข้อมูลส่วนตัวในที่สาธารณะ</span>
+                                </div>
+                            </div>
+
+                            <!-- Media Literacy Article -->
+                            <div class="literacy-article">
+                                <h4><span class="material-icons">article</span> บทความ: การรู้เท่าทันสื่อ (Media
+                                    Literacy)</h4>
+                                <p>
+                                    การรู้เท่าทันสื่อ คือ ความสามารถในการ "เข้าถึง" "วิเคราะห์" "ประเมิน" และ
+                                    "สร้างสรรค์" สื่อในรูปแบบต่างๆ
+                                    ท่ามกลางกระแสข้อมูลข่าวสารที่ไหลเวียนอย่างรวดเร็ว
+                                    พลเมืองดิจิทัลต้องมีทักษะในการตั้งคำถามต่อสิ่งที่เห็น:
+                                </p>
+                                <ul>
+                                    <li><strong>ใครเป็นคนสร้างสื่อนี้?</strong> (Authorship)</li>
+                                    <li><strong>ใช้เทคนิคอะไรเพื่อดึงดูดความสนใจ?</strong> (Format)</li>
+                                    <li><strong>คนอื่นอาจเข้าใจสื่อนี้ต่างจากเราอย่างไร?</strong> (Audience)</li>
+                                    <li><strong>มีค่านิยมหรือมุมมองใดที่แฝงอยู่?</strong> (Content)</li>
+                                    <li><strong>สื่อนี้ถูกสร้างขึ้นเพื่ออะไร?</strong> (Purpose)</li>
+                                </ul>
+                                <p>
+                                    การฝึกฝนทักษะเหล่านี้จะช่วยให้เราไม่ตกเป็นเหยื่อของข่าวลวง (Fake News)
+                                    และสามารถใช้ประโยชน์จากเทคโนโลยีได้อย่างเต็มประสิทธิภาพ
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <section id="ethics">
+        <h2 class="section-title fade-in">จริยธรรมและความสมดุล</h2>
+        <div class="card-grid">
+            <div class="card fade-in">
+                <div class="card-icon"><span class="material-icons">balance</span></div>
+                <h3>Digital Balance</h3>
+                <p>แบ่งเวลาการใช้งานหน้าจอ (Screen Time) ให้เหมาะสม ไม่เสพติดโซเชียลมีเดียจนกระทบต่อสุขภาพกายและใจ
+                    <br>
+                    <a href="https://cclickthailand.com/wp-content/uploads/2020/04/screening_time.pdf" target="_blank"
+                        style="color: var(--primary-color); display: inline-block; margin-top: 10px;">คำแนะนำเรื่อง
+                        Screen Time</a>
+                </p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon"><span class="material-icons">psychology</span></div>
+                <h3>Digital Empathy</h3>
+                <p>มีใจเขาใจเรา เห็นอกเห็นใจผู้อื่น ไม่ใช้ถ้อยคำรุนแรง และไม่ด่วนตัดสินใครจากข้อมูลเพียงด้านเดียว
+                    <br>
+                    <a href="https://cclickthailand.com/wp-content/uploads/2020/04/digital_empathy.pdf" target="_blank"
+                        style="color: var(--primary-color); display: inline-block; margin-top: 10px;">อ่านเรื่อง Digital
+                        Empathy</a>
+                </p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon"><span class="material-icons">thumb_up_alt</span></div>
+                <h3>Digital Footprint</h3>
+                <p>ตระหนักว่าทุกการกระทำทิ้งร่องรอยไว้เสมอ จงสร้างร่องรอยที่ดีเพื่อภาพลักษณ์ของตนเองในอนาคต
+                    <br>
+                    <a href="https://www.etda.or.th/th/Useful-Resource/ETDA_Digital_Footprint.aspx" target="_blank"
+                        style="color: var(--primary-color); display: inline-block; margin-top: 10px;">รู้จัก Digital
+                        Footprint (ETDA)</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz">
+        <h2 class="section-title fade-in">แบบทดสอบพลเมืองดิจิทัล</h2>
+        <div class="quiz-container fade-in">
+            <div id="quiz-start">
+                <p class="subtitle" style="margin: 0 auto 2rem auto;">ทดสอบความรู้ของคุณเกี่ยวกับพลเมืองดิจิทัล จำนวน 40
+                    ข้อ</p>
+                <button class="btn" onclick="startQuiz()">เริ่มทำแบบทดสอบ</button>
+            </div>
+
+            <div id="quiz-game" style="display: none;">
+                <div class="quiz-header">
+                    <span id="question-count" style="color: var(--secondary-color); font-weight: 600;">ข้อที่
+                        1/40</span>
+                    <div id="score-live" style="float: right; color: var(--primary-color);">คะแนน: 0</div>
+                </div>
+                <div class="question-text" id="question-text">
+                    <!-- Question goes here -->
+                </div>
+                <div class="options-container" id="options-container">
+                    <!-- Options go here -->
+                </div>
+                <div class="feedback-section" id="feedback-section">
+                    <!-- Feedback goes here -->
+                </div>
+                <div class="quiz-footer">
+                    <button class="btn" id="next-btn" onclick="nextQuestion()" style="display: none;">ข้อถัดไป</button>
+                </div>
+            </div>
+
+            <div id="quiz-result" style="display: none;" class="results-container">
+                <h3>ทำแบบทดสอบเสร็จสิ้น!</h3>
+                <div class="final-score" id="final-score">35/40</div>
+                <p id="final-message" class="subtitle">ยอดเยี่ยมมาก!</p>
+                <button class="btn" onclick="restartQuiz()">ทำแบบทดสอบอีกครั้ง</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="references">
+        <h2 class="section-title fade-in">แหล่งอ้างอิง</h2>
+        <div class="card-grid">
+            <div class="card fade-in" style="grid-column: 1 / -1;">
+                <div class="card-icon"><span class="material-icons">menu_book</span></div>
+                <h3>เอกสารและเว็บไซต์อ้างอิง</h3>
+                <ul style="text-align: left; margin-left: 1.5rem; color: #b0c4de; margin-top: 1rem;">
+                    <li style="margin-bottom: 0.5rem;">
+                        <a href="https://drive.google.com/file/d/160_lp_Gb89Nm8J69RUjOuF2e1EGAzR4D/view" target="_blank"
+                            style="color: #b0c4de; text-decoration: none; transition: color 0.3s;"
+                            onmouseover="this.style.color='#00f2ea'" onmouseout="this.style.color='#b0c4de'">
+                            สำนักงานพัฒนาธุรกรรมทางอิเล็กทรอนิกส์ (ETDA). (2021).
+                            <em>คู่มือการรู้เท่าทันสื่อดิจิทัล.</em>
+                        </a>
+                    </li>
+                    <li style="margin-bottom: 0.5rem;">
+                        <a href="https://www.digitalcitizenship.net/" target="_blank"
+                            style="color: #b0c4de; text-decoration: none; transition: color 0.3s;"
+                            onmouseover="this.style.color='#00f2ea'" onmouseout="this.style.color='#b0c4de'">
+                            Ribble, M. (2015). <em>Digital Citizenship in Schools.</em> International Society for
+                            Technology in Education.
+                        </a>
+                    </li>
+                    <li style="margin-bottom: 0.5rem;">
+                        <a href="https://www.commonsense.org/education/digital-citizenship/curriculum" target="_blank"
+                            style="color: #b0c4de; text-decoration: none; transition: color 0.3s;"
+                            onmouseover="this.style.color='#00f2ea'" onmouseout="this.style.color='#b0c4de'">
+                            Common Sense Education. (n.d.). <em>Digital Citizenship Curriculum.</em>
+                        </a>
+                    </li>
+                    <li style="margin-bottom: 0.5rem;">
+                        <a href="https://www.thaimediafund.or.th/" target="_blank"
+                            style="color: #b0c4de; text-decoration: none; transition: color 0.3s;"
+                            onmouseover="this.style.color='#00f2ea'" onmouseout="this.style.color='#b0c4de'">
+                            กองทุนพัฒนาสื่อปลอดภัยและสร้างสรรค์.
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Digital Citizenship 21Project. Created for Educational Purpose.</p>
+    </footer>
+</body>
+
+</html>
